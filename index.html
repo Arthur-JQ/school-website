@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школа Искусств</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#home" class="logo">Школа Искусств</a>
+            <div class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О школе</a></li>
+                <li><a href="#courses">Курсы</a></li>
+                <li><a href="#teachers">Преподаватели</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Раскройте свой <span class="hero-accent">творческий потенциал</span></h1>
+            <p>Профессиональное обучение искусству в атмосфере вдохновения и мастерства</p>
+            <a href="#courses" class="cta-button">Начать обучение</a>
+        </div>
+    </section>
+
+    <section class="about-school reveal" id="about">
+        <div class="container">
+            <div class="about-school-content">
+                <h2 class="section-title">О школе</h2>
+                <p>Школа Искусств — это современное образовательное пространство, где каждый может найти свой путь в мире творчества и технологий. Мы объединяем традиционные методы обучения с инновационными подходами, создавая уникальную среду для развития талантов.</p>
+                <p>Наша миссия — помочь студентам раскрыть свой потенциал, получить практические навыки и построить успешную карьеру в выбранной области.</p>
+                
+                <h3 style="margin-top: var(--spacing-lg); margin-bottom: var(--spacing-md); font-size: 24px; font-weight: 300; color: var(--color-black);">Мы преподаём:</h3>
+                <div class="languages-grid">
+                    <div class="language-item reveal">
+                        <svg class="language-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 7h8v2H8zm0 4h6v2H8zm0 4h4v2H8z" fill="currentColor"/>
+                        </svg>
+                        <span class="language-name">JavaScript</span>
+                    </div>
+                    <div class="language-item reveal">
+                        <svg class="language-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="9" cy="9" r="2" fill="currentColor"/>
+                            <circle cx="15" cy="9" r="2" fill="currentColor"/>
+                            <path d="M7 14h10v2H7z" fill="currentColor"/>
+                        </svg>
+                        <span class="language-name">Python</span>
+                    </div>
+                    <div class="language-item reveal">
+                        <svg class="language-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 7h8v2H8zm0 4h8v2H8zm0 4h5v2H8z" fill="currentColor"/>
+                        </svg>
+                        <span class="language-name">Java</span>
+                    </div>
+                    <div class="language-item reveal">
+                        <svg class="language-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 7h8v2H8zm0 4h6v2H8zm0 4h4v2H8z" fill="currentColor"/>
+                            <circle cx="18" cy="6" r="1.5" fill="currentColor"/>
+                        </svg>
+                        <span class="language-name">C++</span>
+                    </div>
+                    <div class="language-item reveal">
+                        <svg class="language-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M7 7l6 5-6 5V7zm8 0h4v2h-4zm0 4h4v2h-4zm0 4h3v2h-3z" fill="currentColor"/>
+                        </svg>
+                        <span class="language-name">HTML</span>
+                    </div>
+                    <div class="language-item reveal">
+                        <svg class="language-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 7h8v2H8zm0 4h6v2H8zm0 4h5v2H8z" fill="currentColor"/>
+                            <circle cx="17" cy="17" r="1.5" fill="currentColor"/>
+                        </svg>
+                        <span class="language-name">CSS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="courses-section reveal" id="courses">
+        <div class="container">
+            <h2 class="section-title">Курсы</h2>
+            <div class="courses-grid">
+                <div class="course-card reveal">
+                    <h3 class="course-title">Основы веб-разработки</h3>
+                    <p class="course-duration">Продолжительность: 3 месяца</p>
+                    <a href="#" class="course-button">Подробнее</a>
+                </div>
+                <div class="course-card reveal">
+                    <h3 class="course-title">JavaScript продвинутый</h3>
+                    <p class="course-duration">Продолжительность: 4 месяца</p>
+                    <a href="#" class="course-button">Подробнее</a>
+                </div>
+                <div class="course-card reveal">
+                    <h3 class="course-title">Python для начинающих</h3>
+                    <p class="course-duration">Продолжительность: 3 месяца</p>
+                    <a href="#" class="course-button">Подробнее</a>
+                </div>
+                <div class="course-card reveal">
+                    <h3 class="course-title">Дизайн интерфейсов</h3>
+                    <p class="course-duration">Продолжительность: 2 месяца</p>
+                    <a href="#" class="course-button">Подробнее</a>
+                </div>
+                <div class="course-card reveal">
+                    <h3 class="course-title">Мобильная разработка</h3>
+                    <p class="course-duration">Продолжительность: 5 месяцев</p>
+                    <a href="#" class="course-button">Подробнее</a>
+                </div>
+                <div class="course-card reveal">
+                    <h3 class="course-title">Базы данных</h3>
+                    <p class="course-duration">Продолжительность: 3 месяца</p>
+                    <a href="#" class="course-button">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="teachers-section reveal" id="teachers">
+        <div class="container">
+            <h2 class="section-title">Наши преподаватели</h2>
+            <div class="teachers-grid">
+                <div class="teacher-card reveal">
+                    <div class="teacher-photo">АМ</div>
+                    <h3 class="teacher-name">Анна Макарова</h3>
+                    <p class="teacher-specialization">Веб-разработка, JavaScript</p>
+                    <p class="teacher-description">Опыт работы более 8 лет. Специализируется на современных фреймворках и лучших практиках разработки.</p>
+                </div>
+                <div class="teacher-card reveal">
+                    <div class="teacher-photo">ПС</div>
+                    <h3 class="teacher-name">Пётр Смирнов</h3>
+                    <p class="teacher-specialization">Python, Data Science</p>
+                    <p class="teacher-description">Преподаватель с богатым опытом в области машинного обучения и анализа данных. Автор нескольких курсов.</p>
+                </div>
+                <div class="teacher-card reveal">
+                    <div class="teacher-photo">МВ</div>
+                    <h3 class="teacher-name">Мария Волкова</h3>
+                    <p class="teacher-specialization">UI/UX дизайн</p>
+                    <p class="teacher-description">Дизайнер с международным опытом работы в крупных компаниях. Эксперт в создании интуитивных интерфейсов.</p>
+                </div>
+                <div class="teacher-card reveal">
+                    <div class="teacher-photo">ДК</div>
+                    <h3 class="teacher-name">Дмитрий Козлов</h3>
+                    <p class="teacher-specialization">Мобильная разработка</p>
+                    <p class="teacher-description">Разработчик мобильных приложений для iOS и Android. Опыт создания приложений для миллионов пользователей.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Email: <a href="mailto:info@school-art.ru">info@school-art.ru</a></p>
+                    <p>Телефон: <a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+                    <p>Адрес: г. Москва, ул. Примерная, д. 10</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Социальные сети</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="VKontakte">
+                            <svg class="social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12.785 16.241s.287-.033.435-.2c.136-.15.132-.433.132-.433s-.02-1.29.58-1.48c.593-.185 1.354.922 2.16 1.329.607.308 1.067.24 1.067.24l2.142-.031s1.117-.071.587-.944c-.044-.07-.308-.643-1.588-1.818-1.343-1.244-1.162-.521.454-1.597.982-.82 1.375-1.321 1.251-1.533-.117-.198-.84-.146-.84-.146l-2.165.014s-.16-.022-.278.05c-.107.068-.175.224-.175.224s-.315.83-.733 1.536c-.884 1.488-1.238 1.568-1.382 1.477-.337-.211-.253-.848-.253-1.299 0-1.411.213-2-.419-2.152-.21-.051-.364-.085-.901-.09-.688-.008-1.269.002-1.597.171-.22.114-.389.369-.286.383.128.018.417.077.568.282.196.266.189.864.189.864s.113 1.69-.263 1.901c-.258.146-.613-.152-1.377-1.524-.391-.707-.687-1.487-.687-1.487s-.057-.135-.159-.208c-.123-.089-.294-.117-.294-.117l-2.055.014s-.308.009-.422.141c-.1.116-.008.357-.008.357s1.625 3.783 3.465 5.693c1.686 1.756 3.613 1.637 3.613 1.637h.855z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Telegram">
+                            <svg class="social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.13-.31-1.09-.66.02-.18.27-.37.74-.56 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="GitHub">
+                            <svg class="social-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Подписка на новости</h3>
+                    <p>Получайте информацию о новых курсах и событиях</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Ваш email" required>
+                        <button type="submit" class="newsletter-button">Отправить</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Школа Искусств. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
